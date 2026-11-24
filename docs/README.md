@@ -61,19 +61,21 @@
 
 ## История изменений проекта (Commit History)
 
-| Хеш коммита | Сообщение коммита                                                  |
-| :---------- | :----------------------------------------------------------------- |
-| `8ba9aeb`   | L-03: Circle and square added                                      |
-| `d078c8d`   | L-03: Docs added                                                   |
-| `c7d1c57`   | feat(rectangle): add area and perimeter calculations               |
-| `3fc94a4`   | feat(triangle): add area and perimeter calculations                |
-| `1956a14`   | feat(sphere): add 3d sphere surface area and volume calculations   |
-| `41b2743`   | docs(circle): add docstrings with parameters and usage examples    |
-| `c8ddeab`   | fix(circle): remove debug print call                               |
-| `0e06a71`   | docs(square): add docstrings with parameters and usage examples    |
-| `92480e2`   | docs(rectangle): add docstrings with parameters and usage examples |
-| `96a08de`   | docs(triangle): add docstrings with parameters and using examples  |
-| `943c11c`   | docs(sphere): add docstrings with parameters and usage examples    |
-| `1d15e3c`   | refactor(triangle): return int if area is whole number             |
-
-*(Примечание: коммит добавления текущей документации является последней записью в репозитории и не включён в таблицу ввиду невозможности рекурсивной фиксации собственного хэша).*
+| Хеш коммита | Сообщение коммита |
+| :--- | :--- |
+| `8ba9aeb` | L-03: Circle and square added |
+| `d078c8d` | L-03: Docs added |
+| `c7d1c57` | feat(rectangle): add area and perimeter calculations |
+| `3fc94a4` | feat(triangle): add area and perimeter calculations |
+| `1956a14` | feat(sphere): add 3d sphere surface area and volume calculations |
+| `41b2743` | docs(circle): add docstrings with parameters and usage examples |
+| `c8ddeab` | fix(circle): remove debug print call |
+| `0e06a71` | docs(square): add docstrings with parameters and usage examples |
+| `92480e2` | docs(rectangle): add docstrings with parameters and usage examples |
+| `96a08de` | docs(triangle): add docstrings with parameters and using examples |
+| `943c11c` | docs(sphere): add docstrings with parameters and usage examples |
+| `1d15e3c` | refactor(triangle): return int if area is whole number |
+| `b37df42` | docs: add documentation directory with project history |
+| `2042f3a` | docs: update root readme with markdown table and usage examples |
+| `1610e0e` | fix: correct typos in docstrings and update readme |
+| `695ee61` | test: add unit tests for geometry functions |
